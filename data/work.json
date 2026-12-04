@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "areas": [
   "North East",
   "North West",
@@ -26,127 +26,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "103802-2026",
-   "title": "Garden Landscaping",
-   "buyer": "Billericay Town Council",
-   "area": "East of England",
-   "place": "Billericay",
-   "value": "£30,000",
-   "term": "",
-   "closes": "2026-11-30T17:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Surfacing & groundworks"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/103802-2026",
-   "county": "East of England"
-  },
-  {
-   "id": "101613-2026",
-   "title": "Subcontractors and Specialist Contractors for Building Services - UPVC Windows and Doors",
-   "buyer": "West Dunbartonshire Council",
-   "area": "Scotland",
-   "place": "Dumbarton",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-01T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/101613-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "101747-2026",
-   "title": "SPS-02361 Substance Screening & Related Services",
-   "buyer": "Scottish Prison Service",
-   "area": "Scotland",
-   "place": "Edinburgh",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-01T14:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/101747-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "103759-2026",
-   "title": "Creation of a new mountain bike trail at Balloch Castle Country Park",
-   "buyer": "West Dunbartonshire Council",
-   "area": "Scotland",
-   "place": "Dumbarton",
-   "value": "£434,000",
-   "term": "",
-   "closes": "2026-12-02T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment",
-    "Demolition"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/103759-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "094470-2026",
-   "title": "CPU 7328 Development for Social Housing of former United Reform Church, Clifton",
-   "buyer": "Nottingham City Council",
-   "area": "East Midlands",
-   "place": "Nottingham",
-   "value": "£4.6m",
-   "term": "",
-   "closes": "2026-12-02T12:00",
-   "call": "bid",
-   "why": "Marked by the buyer as suitable for small firms. A realistic one to go for.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": true,
-   "url": "https://www.find-tender.service.gov.uk/Notice/094470-2026"
-  },
-  {
-   "id": "105076-2026",
-   "title": "Crane Provision Framework",
-   "buyer": "KBS Maritime Ltd",
-   "area": "South East",
-   "place": "Portsmouth",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-03T15:00",
-   "call": "check",
-   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
-   "route": "Framework",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/105076-2026",
-   "county": "South East"
-  },
   {
    "id": "105665-2026",
    "title": "Neighbourhood Plan Consultancy Services",
@@ -433,6 +312,25 @@
    "county": "Scotland"
   },
   {
+   "id": "114615-2026",
+   "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
+   "buyer": "AMEY DEFENCE SERVICES LIMITED",
+   "area": "East Midlands",
+   "place": "Huntingdon",
+   "value": "£50,000",
+   "term": "",
+   "closes": "2026-12-16T11:59",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Demolition"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026"
+  },
+  {
    "id": "108677-2026",
    "title": "Landscape Maintenance and Common Close Cleaning Services Contract 2027-2029",
    "buyer": "Southside Housing Association Ltd",
@@ -472,6 +370,26 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/108639-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "114642-2026",
+   "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region",
+   "buyer": "AMEY DEFENCE SERVICES LIMITED",
+   "area": "East Midlands",
+   "place": "London",
+   "value": "£113,000",
+   "term": "",
+   "closes": "2026-12-16T23:59",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Heating & plumbing",
+    "Demolition"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026"
   },
   {
    "id": "107545-2026",
@@ -555,6 +473,45 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/105634-2026",
    "county": "London"
+  },
+  {
+   "id": "114849-2026",
+   "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
+   "buyer": "Bristol City Council",
+   "area": "South West",
+   "place": "Bristol",
+   "value": "£150,000",
+   "term": "",
+   "closes": "2026-12-18T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Maintenance & repairs",
+    "Surfacing & groundworks"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026"
+  },
+  {
+   "id": "114127-2026",
+   "title": "Commercial Vehicle Lease Hire",
+   "buyer": "RAVEN HOUSING TRUST LIMITED",
+   "area": "South East",
+   "place": "Redhill",
+   "value": "£800,000",
+   "term": "",
+   "closes": "2026-12-18T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114127-2026"
   },
   {
    "id": "110101-2026",
@@ -773,7 +730,8 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/112721-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/112721-2026",
+   "county": "Scotland"
   },
   {
    "id": "111990-2026",
@@ -815,6 +773,25 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/108016-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "114856-2026",
+   "title": "ITT for Multi Storey Development Single Building Assessments",
+   "buyer": "Dundee City Council",
+   "area": "Scotland",
+   "place": "Dundee",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-11T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114856-2026"
   },
   {
    "id": "111530-2026",
@@ -877,6 +854,45 @@
    "county": "Scotland"
   },
   {
+   "id": "114257-2026",
+   "title": "SPS-02394 Maintenance of UPS (Uninterruptible Power Supplies)",
+   "buyer": "Scottish Prison Service",
+   "area": "Scotland",
+   "place": "Edinburgh",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-11T14:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114257-2026"
+  },
+  {
+   "id": "113888-2026",
+   "title": "Asbestos Removals",
+   "buyer": "London Borough of Southwark",
+   "area": "London",
+   "place": "London",
+   "value": "£5m",
+   "term": "",
+   "closes": "2027-01-12T00:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Demolition",
+    "Roofing & cladding"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/113888-2026"
+  },
+  {
    "id": "111991-2026",
    "title": "Landscaping Oversight",
    "buyer": "Scottish Enterprise",
@@ -934,6 +950,26 @@
    ],
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/092424-2026"
+  },
+  {
+   "id": "114433-2026",
+   "title": "25EDD011 Kirkcudbright Academy – Fabric Upgrade / Autism Provision",
+   "buyer": "Dumfries and Galloway Council",
+   "area": "Scotland",
+   "place": "Dumfries",
+   "value": "£3.1m",
+   "term": "",
+   "closes": "2027-01-19T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment",
+    "Roofing & cladding"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/114433-2026"
   },
   {
    "id": "111282-2026",
