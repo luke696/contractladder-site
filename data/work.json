@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "areas": [
   "North East",
   "North West",
@@ -26,66 +26,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "105665-2026",
-   "title": "Neighbourhood Plan Consultancy Services",
-   "buyer": "Thrapston Town Council",
-   "area": "North East",
-   "place": "Thrapston",
-   "value": "£40,000",
-   "term": "",
-   "closes": "2026-12-04T17:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/105665-2026",
-   "county": "North East"
-  },
-  {
-   "id": "104835-2026",
-   "title": "Multi-Supplier Framework Agreement for Management Systems Audit Services, Services Relating to Dispute/Claims Advice and Cost Estimation and",
-   "buyer": "Transport Scotland",
-   "area": "Scotland",
-   "place": "Glasgow",
-   "value": "£14.4m",
-   "term": "",
-   "closes": "2026-12-04T17:00",
-   "call": "check",
-   "why": "A large contract. Usually needs strong turnover and track record; smaller firms do better on lots or as a named subcontractor.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/104835-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "105516-2026",
-   "title": "Temporary Traffic Management Services",
-   "buyer": "Falkirk Council",
-   "area": "Scotland",
-   "place": "Larbert",
-   "value": "£3.1m",
-   "term": "",
-   "closes": "2026-12-07T11:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Electrical & renewables"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/105516-2026",
-   "county": "Scotland"
-  },
   {
    "id": "101028-2026",
    "title": "Calvay Housing Association - Landscape Maintenance 2027 - 2030",
@@ -328,7 +268,8 @@
     "Demolition"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026",
+   "county": "East Midlands"
   },
   {
    "id": "108677-2026",
@@ -389,7 +330,8 @@
     "Demolition"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026",
+   "county": "East Midlands"
   },
   {
    "id": "107545-2026",
@@ -492,7 +434,8 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026",
+   "county": "South West"
   },
   {
    "id": "114127-2026",
@@ -511,7 +454,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114127-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114127-2026",
+   "county": "South East"
   },
   {
    "id": "110101-2026",
@@ -791,7 +735,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114856-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114856-2026",
+   "county": "Scotland"
   },
   {
    "id": "111530-2026",
@@ -870,7 +815,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114257-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114257-2026",
+   "county": "Scotland"
   },
   {
    "id": "113888-2026",
@@ -890,7 +836,48 @@
     "Roofing & cladding"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/113888-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/113888-2026",
+   "county": "London"
+  },
+  {
+   "id": "115119-2026",
+   "title": "Asbestos Remediation",
+   "buyer": "London Borough of Haringey",
+   "area": "London",
+   "place": "London",
+   "value": "£4.6m",
+   "term": "",
+   "closes": "2027-01-13T00:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Demolition",
+    "Roofing & cladding"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/115119-2026"
+  },
+  {
+   "id": "115087-2026",
+   "title": "Asbestos Remediation",
+   "buyer": "London Borough of Haringey",
+   "area": "London",
+   "place": "London",
+   "value": "£4.6m",
+   "term": "",
+   "closes": "2027-01-13T00:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Demolition",
+    "Roofing & cladding"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/115087-2026"
   },
   {
    "id": "111991-2026",
@@ -969,7 +956,27 @@
     "Roofing & cladding"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114433-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/114433-2026",
+   "county": "Scotland"
+  },
+  {
+   "id": "115464-2026",
+   "title": "North Glasgow Housing Association (ng homes) - M&E Consultants Framework",
+   "buyer": "North Glasgow Housing Association Ltd.",
+   "area": "Scotland",
+   "place": "Glasgow",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-20T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Heating & plumbing"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/115464-2026"
   },
   {
    "id": "111282-2026",
@@ -990,6 +997,26 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/111282-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "115413-2026",
+   "title": "UPS Annual Maintenance",
+   "buyer": "Caledonian Maritime Assets Ltd (Utility)",
+   "area": "Scotland",
+   "place": "Port Glasgow",
+   "value": "",
+   "term": "",
+   "closes": "2027-02-05T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Maintenance & repairs",
+    "Electrical & renewables"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026"
   },
   {
    "id": "084788-2026",
