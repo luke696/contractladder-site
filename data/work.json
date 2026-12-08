@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "areas": [
   "North East",
   "North West",
@@ -26,27 +26,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "101028-2026",
-   "title": "Calvay Housing Association - Landscape Maintenance 2027 - 2030",
-   "buyer": "Calvay Housing Association",
-   "area": "Scotland",
-   "place": "Glasgow",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-08T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/101028-2026",
-   "county": "Scotland"
-  },
   {
    "id": "109313-2026",
    "title": "Hanging Basket Watering Services",
@@ -857,7 +836,8 @@
     "Roofing & cladding"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/115119-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/115119-2026",
+   "county": "London"
   },
   {
    "id": "115087-2026",
@@ -877,7 +857,8 @@
     "Roofing & cladding"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/115087-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/115087-2026",
+   "county": "London"
   },
   {
    "id": "111991-2026",
@@ -976,7 +957,8 @@
     "Heating & plumbing"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/115464-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/115464-2026",
+   "county": "Scotland"
   },
   {
    "id": "111282-2026",
@@ -1016,7 +998,8 @@
     "Electrical & renewables"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026",
+   "county": "Scotland"
   },
   {
    "id": "084788-2026",
