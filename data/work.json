@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "areas": [
   "North East",
   "North West",
-  "Yorkshire and the Humber",
   "East Midlands",
   "West Midlands",
   "East of England",
@@ -26,67 +25,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "109313-2026",
-   "title": "Hanging Basket Watering Services",
-   "buyer": "Barnsley Metropolitan Borough Council",
-   "area": "Yorkshire and the Humber",
-   "place": "Barnsley, South Yorkshire",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-09T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/109313-2026",
-   "county": "Yorkshire and the Humber"
-  },
-  {
-   "id": "106031-2026",
-   "title": "Provision of Grounds Maintenance and Winter Gritting Services",
-   "buyer": "New College Lanarkshire",
-   "area": "Scotland",
-   "place": "Motherwell",
-   "value": "£240,000",
-   "term": "",
-   "closes": "2026-12-09T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/106031-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "104142-2026",
-   "title": "Pitch & athletics facilities repairs & maintenance in non-domestic properties (measured term contract 2027)",
-   "buyer": "East Renfrewshire Council",
-   "area": "Scotland",
-   "place": "Giffnock",
-   "value": "£400,000",
-   "term": "",
-   "closes": "2026-12-09T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/104142-2026",
-   "county": "Scotland"
-  },
   {
    "id": "112512-2026",
    "title": "High Road West, Phase 1A Employers Agent and Quantity Surveyor",
@@ -497,6 +435,25 @@
    "county": "Scotland"
   },
   {
+   "id": "116563-2026",
+   "title": "The object of the contract is to plant a new  woodland area of Battlehill Wood.",
+   "buyer": "Aberdeenshire Council",
+   "area": "Scotland",
+   "place": "Aberdeen",
+   "value": "£60,000",
+   "term": "",
+   "closes": "2026-12-21T16:30",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Fencing"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026"
+  },
+  {
    "id": "109202-2026",
    "title": "FTS058 Reception Services - An Lochran, Inverness",
    "buyer": "Highlands and Islands Enterprise",
@@ -819,6 +776,25 @@
    "county": "London"
   },
   {
+   "id": "116322-2026",
+   "title": "18/1395 Horticulture and Landscaping Supplies",
+   "buyer": "Moray Council",
+   "area": "Scotland",
+   "place": "Elgin",
+   "value": "£350,000",
+   "term": "",
+   "closes": "2027-01-12T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Grounds & landscaping"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/116322-2026"
+  },
+  {
    "id": "115119-2026",
    "title": "Asbestos Remediation",
    "buyer": "London Borough of Haringey",
@@ -879,6 +855,25 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/111991-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "116426-2026",
+   "title": "Provision of Jet Impact Patching (Isle of Arran)",
+   "buyer": "North Ayrshire Council",
+   "area": "Scotland",
+   "place": "Irvine",
+   "value": "£150,000",
+   "term": "",
+   "closes": "2027-01-14T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Surfacing & groundworks"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/116426-2026"
   },
   {
    "id": "112583-2026",
