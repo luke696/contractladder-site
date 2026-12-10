@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "areas": [
   "North East",
   "North West",
@@ -451,7 +451,8 @@
     "Fencing"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026",
+   "county": "Scotland"
   },
   {
    "id": "109202-2026",
@@ -776,6 +777,25 @@
    "county": "London"
   },
   {
+   "id": "117195-2026",
+   "title": "Training for Mobile Device Repair, Digital Forensics",
+   "buyer": "Scottish Police Authority",
+   "area": "Scotland",
+   "place": "Glasgow",
+   "value": "£150,000",
+   "term": "",
+   "closes": "2027-01-12T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117195-2026"
+  },
+  {
    "id": "116322-2026",
    "title": "18/1395 Horticulture and Landscaping Supplies",
    "buyer": "Moray Council",
@@ -792,7 +812,8 @@
     "Grounds & landscaping"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/116322-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/116322-2026",
+   "county": "Scotland"
   },
   {
    "id": "115119-2026",
@@ -873,7 +894,8 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/116426-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/116426-2026",
+   "county": "Scotland"
   },
   {
    "id": "112583-2026",
@@ -995,6 +1017,26 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "117275-2026",
+   "title": "The Provision of Cladding, Fire Stopping and Curtain Wall Remedial Works at Glasgow Kelvin College, Springburn Campus",
+   "buyer": "Glasgow Kelvin College",
+   "area": "Scotland",
+   "place": "Glasgow",
+   "value": "",
+   "term": "",
+   "closes": "2027-02-12T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Roofing & cladding",
+    "Demolition"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117275-2026"
   },
   {
    "id": "084788-2026",
