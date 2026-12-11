@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "areas": [
   "North East",
   "North West",
@@ -25,89 +25,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "112512-2026",
-   "title": "High Road West, Phase 1A Employers Agent and Quantity Surveyor",
-   "buyer": "London Borough of Haringey",
-   "area": "London",
-   "place": "London",
-   "value": "£210,000",
-   "term": "",
-   "closes": "2026-12-11T00:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/112512-2026",
-   "county": "London"
-  },
-  {
-   "id": "106971-2026",
-   "title": "Clyde Valley Group - Contract for Roof Repairs and Minor Works",
-   "buyer": "Clyde Valley Housing Association Limited",
-   "area": "Scotland",
-   "place": "Motherwell",
-   "value": "£375,000",
-   "term": "",
-   "closes": "2026-12-11T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Roofing & cladding",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/106971-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "106832-2026",
-   "title": "EDC/2026/4497 Framework Agreement for Drainage Civil Engineering Works",
-   "buyer": "East Dunbartonshire Council",
-   "area": "Scotland",
-   "place": "Kirkintilloch",
-   "value": "£3.6m",
-   "term": "",
-   "closes": "2026-12-11T12:00",
-   "call": "check",
-   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
-   "route": "Framework",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Surfacing & groundworks",
-    "Demolition"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/106832-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "106517-2026",
-   "title": "Grounds Maintenance Services: 2027-2031",
-   "buyer": "Orkney Islands Council",
-   "area": "Scotland",
-   "place": "Kirkwall",
-   "value": "£2.5m",
-   "term": "",
-   "closes": "2026-12-11T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/106517-2026",
-   "county": "Scotland"
-  },
   {
    "id": "107950-2026",
    "title": "DLGH – Home Owners Support Fund Surveyor Services",
@@ -514,6 +431,25 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/093581-2026"
   },
   {
+   "id": "117361-2026",
+   "title": "Restoration of Victorian Conservatory Attached to Hertford Castle",
+   "buyer": "Hertford Town Council",
+   "area": "North East",
+   "place": "Hertford",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-03T00:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117361-2026"
+  },
+  {
    "id": "111330-2026",
    "title": "Tree Planting and Maintenance",
    "buyer": "University Of Edinburgh",
@@ -793,7 +729,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117195-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117195-2026",
+   "county": "Scotland"
   },
   {
    "id": "116322-2026",
@@ -998,6 +935,25 @@
    "county": "Scotland"
   },
   {
+   "id": "117656-2026",
+   "title": "Heating Installation Services to Domestic Properties, Labour Only and Gas Servicing throughout Fife",
+   "buyer": "Fife Council",
+   "area": "Scotland",
+   "place": "Glenrothes",
+   "value": "£14m",
+   "term": "",
+   "closes": "2027-01-22T12:00",
+   "call": "check",
+   "why": "A large contract. Usually needs strong turnover and track record; smaller firms do better on lots or as a named subcontractor.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Heating & plumbing"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117656-2026"
+  },
+  {
    "id": "115413-2026",
    "title": "UPS Annual Maintenance",
    "buyer": "Caledonian Maritime Assets Ltd (Utility)",
@@ -1036,7 +992,8 @@
     "Demolition"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117275-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117275-2026",
+   "county": "Scotland"
   },
   {
    "id": "084788-2026",
