@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "areas": [
   "North East",
   "North West",
@@ -25,46 +25,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "107950-2026",
-   "title": "DLGH – Home Owners Support Fund Surveyor Services",
-   "buyer": "Scottish Government",
-   "area": "Scotland",
-   "place": "Glasgow",
-   "value": "£150,000",
-   "term": "",
-   "closes": "2026-12-14T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/107950-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "103686-2026",
-   "title": "Pre-Construction, Contract Administration and Post Contract Duties in Connection with the the Construction of a New Municipal Cemetery in Br",
-   "buyer": "Brandon Town Council",
-   "area": "North East",
-   "place": "Brandon 1",
-   "value": "£28,000",
-   "term": "",
-   "closes": "2026-12-14T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/103686-2026",
-   "county": "North East"
-  },
   {
    "id": "108199-2026",
    "title": "Glasgow Business Growth Framework - Phase 4",
@@ -447,7 +407,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117361-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117361-2026",
+   "county": "North East"
   },
   {
    "id": "111330-2026",
@@ -935,6 +896,46 @@
    "county": "Scotland"
   },
   {
+   "id": "118336-2026",
+   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "buyer": "Hillhead Housing Association 2000",
+   "area": "Scotland",
+   "place": "Kirkintilloch",
+   "value": "£140,000",
+   "term": "",
+   "closes": "2027-01-22T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Grounds & landscaping",
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026"
+  },
+  {
+   "id": "118335-2026",
+   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
+   "buyer": "Hillhead Housing Association 2000",
+   "area": "Scotland",
+   "place": "Kirkintilloch",
+   "value": "£140,000",
+   "term": "",
+   "closes": "2027-01-22T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Grounds & landscaping",
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118335-2026"
+  },
+  {
    "id": "117656-2026",
    "title": "Heating Installation Services to Domestic Properties, Labour Only and Gas Servicing throughout Fife",
    "buyer": "Fife Council",
@@ -951,7 +952,67 @@
     "Heating & plumbing"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117656-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117656-2026",
+   "county": "Scotland"
+  },
+  {
+   "id": "118104-2026",
+   "title": "Provision of Naval Architecture Services for Shetland Islands Council",
+   "buyer": "Shetland Islands Council",
+   "area": "Scotland",
+   "place": "Lerwick, Shetland",
+   "value": "£1m",
+   "term": "",
+   "closes": "2027-01-25T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026"
+  },
+  {
+   "id": "117931-2026",
+   "title": "HHP Investment Works Framework - Lewis & Harris",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "area": "Scotland",
+   "place": "Stornoway",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-29T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment",
+    "Surfacing & groundworks"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117931-2026"
+  },
+  {
+   "id": "117930-2026",
+   "title": "HHP Investment Works Framework - Lewis & Harris",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "area": "Scotland",
+   "place": "Stornoway",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-29T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment",
+    "Surfacing & groundworks"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026"
   },
   {
    "id": "115413-2026",
