@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "areas": [
   "North East",
   "North West",
@@ -25,26 +25,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "108199-2026",
-   "title": "Glasgow Business Growth Framework - Phase 4",
-   "buyer": "Glasgow City Council",
-   "area": "Scotland",
-   "place": "Glasgow",
-   "value": "£3.8m",
-   "term": "",
-   "closes": "2026-12-15T12:00",
-   "call": "check",
-   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
-   "route": "Framework",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/108199-2026",
-   "county": "Scotland"
-  },
   {
    "id": "114615-2026",
    "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
@@ -776,6 +756,26 @@
    "county": "Scotland"
   },
   {
+   "id": "118625-2026",
+   "title": "NHSDG Estates & Property - Term Plumbing Contractor",
+   "buyer": "Dumfries and Galloway Health Board",
+   "area": "Scotland",
+   "place": "Dumfries",
+   "value": "£300,000",
+   "term": "",
+   "closes": "2027-01-14T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Heating & plumbing",
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118625-2026"
+  },
+  {
    "id": "116426-2026",
    "title": "Provision of Jet Impact Patching (Isle of Arran)",
    "buyer": "North Ayrshire Council",
@@ -913,7 +913,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026",
+   "county": "Scotland"
   },
   {
    "id": "118335-2026",
@@ -933,7 +934,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118335-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118335-2026",
+   "county": "Scotland"
   },
   {
    "id": "117656-2026",
@@ -956,6 +958,25 @@
    "county": "Scotland"
   },
   {
+   "id": "118833-2026",
+   "title": "Provision of Energy Efficiency Advice and Financial Assistance service",
+   "buyer": "Aberdeenshire Council",
+   "area": "Scotland",
+   "place": "Aberdeen",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-25T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118833-2026"
+  },
+  {
    "id": "118104-2026",
    "title": "Provision of Naval Architecture Services for Shetland Islands Council",
    "buyer": "Shetland Islands Council",
@@ -972,7 +993,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
+   "county": "Scotland"
   },
   {
    "id": "117931-2026",
@@ -992,7 +1014,8 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117931-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117931-2026",
+   "county": "Scotland"
   },
   {
    "id": "117930-2026",
@@ -1012,7 +1035,27 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026",
+   "county": "Scotland"
+  },
+  {
+   "id": "118864-2026",
+   "title": "Whiteinch and Scotstoun Housing Association Cyclical Painterwork Contract",
+   "buyer": "Whiteinch and Scotstoun Housing Association",
+   "area": "Scotland",
+   "place": "Glasgow",
+   "value": "£875,000",
+   "term": "",
+   "closes": "2027-02-02T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Roofing & cladding"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118864-2026"
   },
   {
    "id": "115413-2026",
@@ -1034,6 +1077,25 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "118624-2026",
+   "title": "28 New Housing Units, Teandallon, Evanton - Phase 3",
+   "buyer": "Highland Council",
+   "area": "Scotland",
+   "place": "Inverness",
+   "value": "",
+   "term": "",
+   "closes": "2027-02-09T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026"
   },
   {
    "id": "117275-2026",
