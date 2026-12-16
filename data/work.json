@@ -26,67 +26,6 @@
  ],
  "tenders": [
   {
-   "id": "114615-2026",
-   "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "area": "East Midlands",
-   "place": "Huntingdon",
-   "value": "£50,000",
-   "term": "",
-   "closes": "2026-12-16T11:59",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Demolition"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026",
-   "county": "East Midlands"
-  },
-  {
-   "id": "108677-2026",
-   "title": "Landscape Maintenance and Common Close Cleaning Services Contract 2027-2029",
-   "buyer": "Southside Housing Association Ltd",
-   "area": "Scotland",
-   "place": "Glasgow",
-   "value": "£1.2m",
-   "term": "",
-   "closes": "2026-12-16T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/108677-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "108639-2026",
-   "title": "Ionad Eilean nan Òige - Phase 3",
-   "buyer": "Comann Eachdraidh Eirisgeidh",
-   "area": "Scotland",
-   "place": "Outer Hebrides",
-   "value": "£3m",
-   "term": "",
-   "closes": "2026-12-16T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/108639-2026",
-   "county": "Scotland"
-  },
-  {
    "id": "114642-2026",
    "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region",
    "buyer": "AMEY DEFENCE SERVICES LIMITED",
@@ -773,7 +712,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118625-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118625-2026",
+   "county": "Scotland"
   },
   {
    "id": "116426-2026",
@@ -974,7 +914,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118833-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118833-2026",
+   "county": "Scotland"
   },
   {
    "id": "118104-2026",
@@ -995,6 +936,45 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "119113-2026",
+   "title": "Provision of Gas and Electrical Audit Services",
+   "buyer": "North Ayrshire Council",
+   "area": "Scotland",
+   "place": "Irvine",
+   "value": "£250,000",
+   "term": "",
+   "closes": "2027-01-27T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Electrical & renewables"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/119113-2026"
+  },
+  {
+   "id": "119112-2026",
+   "title": "HHP Investment Works Framework - Uist & Barra",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "area": "Scotland",
+   "place": "Stornoway",
+   "value": "",
+   "term": "",
+   "closes": "2027-01-29T12:00",
+   "call": "check",
+   "why": "A framework or approved list. Getting on it is the hard part; after that, work is called off for years.",
+   "route": "Framework",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment",
+    "Surfacing & groundworks"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/119112-2026"
   },
   {
    "id": "117931-2026",
@@ -1055,7 +1035,8 @@
     "Roofing & cladding"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118864-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118864-2026",
+   "county": "Scotland"
   },
   {
    "id": "115413-2026",
@@ -1079,6 +1060,25 @@
    "county": "Scotland"
   },
   {
+   "id": "119336-2026",
+   "title": "West Highland Museum: Architect-Led Multi-Disciplinary Design Team",
+   "buyer": "West Highland Museum Trust",
+   "area": "Scotland",
+   "place": "Fort William",
+   "value": "",
+   "term": "",
+   "closes": "2027-02-08T12:00",
+   "call": "check",
+   "why": "Check the size, insurance levels and experience they ask for before deciding.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/119336-2026"
+  },
+  {
    "id": "118624-2026",
    "title": "28 New Housing Units, Teandallon, Evanton - Phase 3",
    "buyer": "Highland Council",
@@ -1095,7 +1095,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026",
+   "county": "Scotland"
   },
   {
    "id": "117275-2026",
