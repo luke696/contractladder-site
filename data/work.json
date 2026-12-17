@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "areas": [
   "North East",
   "North West",
-  "East Midlands",
   "West Midlands",
   "East of England",
   "London",
@@ -25,27 +24,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "114642-2026",
-   "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "area": "East Midlands",
-   "place": "London",
-   "value": "£113,000",
-   "term": "",
-   "closes": "2026-12-16T23:59",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Heating & plumbing",
-    "Demolition"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026",
-   "county": "East Midlands"
-  },
   {
    "id": "107545-2026",
    "title": "NHSDG Estates & Property - Term Joinery Contractor",
@@ -954,7 +932,8 @@
     "Electrical & renewables"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/119113-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/119113-2026",
+   "county": "Scotland"
   },
   {
    "id": "119112-2026",
@@ -974,7 +953,8 @@
     "Surfacing & groundworks"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/119112-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/119112-2026",
+   "county": "Scotland"
   },
   {
    "id": "117931-2026",
@@ -1076,7 +1056,8 @@
     "Building & refurbishment"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/119336-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/119336-2026",
+   "county": "Scotland"
   },
   {
    "id": "118624-2026",
