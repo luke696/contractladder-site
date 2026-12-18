@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "areas": [
   "North East",
   "North West",
@@ -24,89 +24,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "107545-2026",
-   "title": "NHSDG Estates & Property - Term Joinery Contractor",
-   "buyer": "Dumfries and Galloway Health Board",
-   "area": "Scotland",
-   "place": "Dumfries",
-   "value": "£180,000",
-   "term": "",
-   "closes": "2026-12-17T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/107545-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "107409-2026",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "area": "Scotland",
-   "place": "Dumfries",
-   "value": "£300,000",
-   "term": "",
-   "closes": "2026-12-17T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/107409-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "107400-2026",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "area": "Scotland",
-   "place": "Dumfries",
-   "value": "£300,000",
-   "term": "",
-   "closes": "2026-12-17T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Grounds & landscaping",
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/107400-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "105634-2026",
-   "title": "Chilton Grove",
-   "buyer": "London Borough of Southwark",
-   "area": "London",
-   "place": "London",
-   "value": "£4m",
-   "term": "",
-   "closes": "2026-12-18T00:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment",
-    "Roofing & cladding"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/105634-2026",
-   "county": "London"
-  },
   {
    "id": "114849-2026",
    "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
