@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "areas": [
   "North East",
   "North West",
   "West Midlands",
   "East of England",
   "London",
-  "South East",
-  "South West",
   "Scotland"
  ],
  "trades": [
@@ -24,107 +22,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "114849-2026",
-   "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
-   "buyer": "Bristol City Council",
-   "area": "South West",
-   "place": "Bristol",
-   "value": "£150,000",
-   "term": "",
-   "closes": "2026-12-18T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Maintenance & repairs",
-    "Surfacing & groundworks"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026",
-   "county": "South West"
-  },
-  {
-   "id": "114127-2026",
-   "title": "Commercial Vehicle Lease Hire",
-   "buyer": "RAVEN HOUSING TRUST LIMITED",
-   "area": "South East",
-   "place": "Redhill",
-   "value": "£800,000",
-   "term": "",
-   "closes": "2026-12-18T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Maintenance & repairs"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/114127-2026",
-   "county": "South East"
-  },
-  {
-   "id": "110101-2026",
-   "title": "Hard Facilities Management",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "area": "Scotland",
-   "place": "Edinburgh",
-   "value": "",
-   "term": "",
-   "closes": "2026-12-18T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Maintenance & repairs",
-    "Electrical & renewables"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/110101-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "094464-2026",
-   "title": "Stone Walling at Milton Road Cemetery in Weston-super-Mare",
-   "buyer": "Weston-super-Mare Town Council",
-   "area": "South West",
-   "place": "Weston-super-Mare",
-   "value": "£75,000",
-   "term": "",
-   "closes": "2026-12-18T12:00",
-   "call": "bid",
-   "why": "Marked by the buyer as suitable for small firms. A realistic one to go for.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": true,
-   "url": "https://www.find-tender.service.gov.uk/Notice/094464-2026"
-  },
-  {
-   "id": "109975-2026",
-   "title": "Ionad Eilean nan Òige - Phase 3",
-   "buyer": "Comann Eachdraidh Eirisgeidh",
-   "area": "Scotland",
-   "place": "Outer Hebrides",
-   "value": "£3m",
-   "term": "",
-   "closes": "2026-12-21T12:00",
-   "call": "check",
-   "why": "Check the size, insurance levels and experience they ask for before deciding.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/109975-2026",
-   "county": "Scotland"
-  },
   {
    "id": "116563-2026",
    "title": "The object of the contract is to plant a new  woodland area of Battlehill Wood.",
@@ -691,6 +588,25 @@
    "county": "Scotland"
   },
   {
+   "id": "120477-2026",
+   "title": "Ventilation and Water Consultancy Services",
+   "buyer": "NHS Lanarkshire",
+   "area": "Scotland",
+   "place": "Bothwell",
+   "value": "£150,000",
+   "term": "",
+   "closes": "2027-01-20T12:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Heating & plumbing"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/120477-2026"
+  },
+  {
    "id": "115464-2026",
    "title": "North Glasgow Housing Association (ng homes) - M&E Consultants Framework",
    "buyer": "North Glasgow Housing Association Ltd.",
@@ -955,6 +871,26 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/115413-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "120853-2026",
+   "title": "CE-54-26 - Remedial Damp Works Framework Agreement",
+   "buyer": "South Ayrshire Council",
+   "area": "Scotland",
+   "place": "Ayr",
+   "value": "£8m",
+   "term": "",
+   "closes": "2027-02-08T12:00",
+   "call": "check",
+   "why": "A large contract. Usually needs strong turnover and track record; smaller firms do better on lots or as a named subcontractor.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment",
+    "Demolition"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/120853-2026"
   },
   {
    "id": "119336-2026",
