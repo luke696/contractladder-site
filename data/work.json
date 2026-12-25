@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "areas": [
   "North East",
   "North West",
@@ -22,46 +22,6 @@
   "Plant hire"
  ],
  "tenders": [
-  {
-   "id": "116563-2026",
-   "title": "The object of the contract is to plant a new  woodland area of Battlehill Wood.",
-   "buyer": "Aberdeenshire Council",
-   "area": "Scotland",
-   "place": "Aberdeen",
-   "value": "£60,000",
-   "term": "",
-   "closes": "2026-12-21T16:30",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Fencing"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026",
-   "county": "Scotland"
-  },
-  {
-   "id": "109202-2026",
-   "title": "FTS058 Reception Services - An Lochran, Inverness",
-   "buyer": "Highlands and Islands Enterprise",
-   "area": "Scotland",
-   "place": "Inverness",
-   "value": "£415,000",
-   "term": "",
-   "closes": "2026-12-22T12:00",
-   "call": "bid",
-   "why": "A single job at a size a small or medium firm can win.",
-   "route": "Tender",
-   "portal": "Find a Tender notice",
-   "trades": [
-    "Building & refurbishment"
-   ],
-   "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/109202-2026",
-   "county": "Scotland"
-  },
   {
    "id": "104024-2026",
    "title": "Ground Maintenance",
@@ -487,6 +447,25 @@
    "county": "Scotland"
   },
   {
+   "id": "122414-2026",
+   "title": "Morden Parade Restoration",
+   "buyer": "London Borough of Merton",
+   "area": "London",
+   "place": "London",
+   "value": "£500,000",
+   "term": "",
+   "closes": "2027-01-14T00:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Electrical & renewables"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/122414-2026"
+  },
+  {
    "id": "118625-2026",
    "title": "NHSDG Estates & Property - Term Plumbing Contractor",
    "buyer": "Dumfries and Galloway Health Board",
@@ -604,7 +583,8 @@
     "Heating & plumbing"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/120477-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/120477-2026",
+   "county": "Scotland"
   },
   {
    "id": "115464-2026",
@@ -832,6 +812,25 @@
    "county": "Scotland"
   },
   {
+   "id": "120922-2026",
+   "title": "Skatepark construction",
+   "buyer": "Downham Market Town Council",
+   "area": "East of England",
+   "place": "Downham Market",
+   "value": "£300,000",
+   "term": "",
+   "closes": "2027-01-31T00:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Building & refurbishment"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/120922-2026"
+  },
+  {
    "id": "118864-2026",
    "title": "Whiteinch and Scotstoun Housing Association Cyclical Painterwork Contract",
    "buyer": "Whiteinch and Scotstoun Housing Association",
@@ -890,7 +889,8 @@
     "Demolition"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/120853-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/120853-2026",
+   "county": "Scotland"
   },
   {
    "id": "119336-2026",
