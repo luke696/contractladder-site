@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "areas": [
   "North East",
   "North West",
@@ -322,6 +322,26 @@
    "sme": false,
    "url": "https://www.find-tender.service.gov.uk/Notice/114257-2026",
    "county": "Scotland"
+  },
+  {
+   "id": "122601-2026",
+   "title": "Grounds Maintenance",
+   "buyer": "Tupton Parish Council",
+   "area": "North East",
+   "place": "Chesterfield",
+   "value": "£48,000",
+   "term": "",
+   "closes": "2027-01-11T17:00",
+   "call": "bid",
+   "why": "A single job at a size a small or medium firm can win.",
+   "route": "Tender",
+   "portal": "Find a Tender notice",
+   "trades": [
+    "Grounds & landscaping",
+    "Maintenance & repairs"
+   ],
+   "sme": false,
+   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026"
   },
   {
    "id": "113888-2026",
