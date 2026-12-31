@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "areas": [
   "North East",
   "North West",
@@ -341,7 +341,8 @@
     "Maintenance & repairs"
    ],
    "sme": false,
-   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026"
+   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026",
+   "county": "North East"
   },
   {
    "id": "113888-2026",
